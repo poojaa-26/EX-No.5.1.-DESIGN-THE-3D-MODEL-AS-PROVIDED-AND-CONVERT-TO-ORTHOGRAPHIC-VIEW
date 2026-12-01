@@ -12,30 +12,45 @@ To create orthographic view of given 3D model
 
 ## PROCEDURE:
 
-### STEP-1:
-Open Fusion 360 and select file and click new file
+Part 1: Creating the 3D Model 
 
-### STEP-2:
-Select sketch option and choose create sketch
+ 1. Launch the Software: Open the CAD application and start a new Part file. Set the measurement units to millimeters (mm).  2. Select the Sketch Plane: Choose the appropriate reference plane (Front, Top, or Right) to begin the base sketch.  3. Draw the Base Profile: Use 2D sketching tools (Line, Circle, Arc, Rectangle) to draw the primary profile of the component according to the provided dimensions.
 
-### STEP-3: 
-1. Create the sketch using circle, line, trim operations as shown in figure
-2. Apply finish sketch 
+<img width="548" height="402" alt="image" src="https://github.com/user-attachments/assets/9f66a3eb-01e0-440d-b151-8414e22878ae" />
 
-### STEP-4:
- Use the extrude option to convert the 2D to 3D.
+4. Apply Constraints: Add geometric and dimensional constraints to fully define the sketch. 
+ 5. Generate 3D Features: Exit the sketch mode and use solid modeling features such as Extrude, Revolve, Cut-Extrude, Fillet, or Chamfer to build the 3D geometry step by step. 
+ 6. Verify and Save: Check the completed 3D model against the given drawing dimensions and save the part file.
 
-### STEP-5:
-Switch to drawing mode from design mode 
-          
-### STEP-6:
-1. Select the base view and position the model to project from base view 
-2. Select the projected view to generate orthographic projections
+<img width="745" height="546" alt="image" src="https://github.com/user-attachments/assets/9a0d63ec-d9bf-48e4-82e2-634e0fbcbb98" />
 
-## INPUT
-![image](https://user-images.githubusercontent.com/113594316/199408705-ed302b2a-90c3-41c0-9cc4-791a93366e2a.png)
+Part 2: Converting to Orthographic Views 
+
+ 1. Open Drawing Environment: Start a new Drawing / Drafting sheet in the CAD software and select a standard sheet size (e.g., A4 or A3). 
+ 2. Import the 3D Model: Browse and insert the saved 3D part file into the drawing workspace. 
+ 3. Place the Base View: Select the Front View as the primary base view and place it on the drawing sheet.
+
+<img width="743" height="435" alt="image" src="https://github.com/user-attachments/assets/1d08bec4-6fa0-4e84-8edc-b4ed5915b26b" />
+
+
+4. Project Orthographic Views: Use the Projected View tool to generate the Top View (below or above the front view depending on 
+First/Third Angle projection) and the Side View (Left or Right).  5. Add Isometric View (Optional): Place an isometric view in the top corner for 3D visual reference.
+
+<img width="748" height="472" alt="image" src="https://github.com/user-attachments/assets/8df119ca-0ddb-4380-975e-2398f4f986fe" />
+
+ 6. Add Dimensions and Annotations: Use the Smart Dimension or Annotate tool to display all necessary dimensions, centerlines, and hidden lines clearly. 
+ 7. Complete Title Block and Save: Fill in the title block details (Name, Roll No., Title, Scale, Projection Symbol) and save or print the final drawing sheet.
+
+<img width="552" height="662" alt="image" src="https://github.com/user-attachments/assets/999b5b28-0ccc-456c-800c-700962ce8a93" />
+
+
 
 ## OUTPUT
+
+<img width="748" height="586" alt="image" src="https://github.com/user-attachments/assets/c52402a8-ae28-4383-a5bf-9b52c74d5d29" />
+
+<img width="1078" height="756" alt="WhatsApp Image 2026-11-29 at 10 20 55 PM (3)" src="https://github.com/user-attachments/assets/c2f5116d-256e-444a-9c2c-93a1bf8588c9" />
+
 
 
 ## RESULT:
